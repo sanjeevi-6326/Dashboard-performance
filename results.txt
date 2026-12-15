@@ -1,0 +1,7 @@
+Before: 7.646 s per filter change
+After: 0.005 s per filter change
+Speed-up: 1682x
+One-time preparation: 3.39 s
+sales.csv: 44.3 MB, summary.parquet: 6.3 KB
+Memory, all columns vs needed columns with small types: 81 MB vs 10 MB
+Results identical: yes

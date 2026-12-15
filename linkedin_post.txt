@@ -1,0 +1,13 @@
+⚡ Dashboard Performance Optimisation
+
+I optimised a deliberately slow pandas dashboard on 1 million rows (simulated data).
+
+🔹 Before: 7.646 s per filter change
+🔹 After: 0.005 s, with identical results
+🔹 How: vectorised code, smaller data types, pre-aggregation and Parquet
+
+My takeaway: do not repeat heavy work on every click.
+
+GitHub: [your repo link]
+
+#Pandas #Python #Performance #DataAnalytics #Portfolio #BTech #AIandDS
